@@ -178,7 +178,7 @@ python3 capture-daily-insights/scripts/archive_check.py --archive /path/to/perso
 
 **白志雄 · 志雄 AI FDE**<br>
 志亚科技创始人 · 企业 AI 落地 FDE · DataWhale FDE 100 先锋人物<br>
-8 年 IT 从业经验，前世界 500 强 IT 项目经理。聚焦企业 AI 咨询、培训与定制实施。
+10 年 IT 从业经验，前世界 500 强 IT 项目经理。聚焦企业 AI 咨询、培训与定制实施。
 
 **做 AI 时代企业真正需要的解决方案。**
 
